@@ -1,10 +1,10 @@
 {
-  "image_digest": "sha256:55dc99f76911a644a705ea4a07413ed8350ae99da6320f45b467dfddb1785279",
+  "image_digest": "sha256:cfb3da5a907082f215b81800a22a7e2d8d5452c575dfccc00bca80f8289b7a41",
   "input_digest": "11bfe843fe29c983b3234a5ddeec4b8408df12257f9a2a6f625d88edd49f2f41",
   "platforms": [
     "linux/amd64",
     "linux/arm64"
   ],
-  "upstream_digest": "sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf",
-  "version": "3.24.4"
+  "upstream_digest": "sha256:c0842bd71f735671dfed8716632d34c9774e108e836aaae37b7109f30ad238e1",
+  "version": "3.25.0"
 }
