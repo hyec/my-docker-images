@@ -1,5 +1,5 @@
 # Generated from Dockerfile.template; edit the template instead.
-FROM docker.io/library/alpine:3.25.0@sha256:c0842bd71f735671dfed8716632d34c9774e108e836aaae37b7109f30ad238e1 AS build
+FROM docker.io/library/alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS build
 
 ARG BLUEZ_VERSION=5.87
 ARG BLUEZ_SHA256=26bdcf2cebd7310c6f598850606b037ef0c515fe6608ebc54d22c50c4c32b35f
@@ -25,7 +25,7 @@ RUN curl -fsSL "https://www.kernel.org/pub/linux/bluetooth/bluez-${BLUEZ_VERSION
     && cp tools/btproxy /out/btproxy \
     && cp COPYING /out/licenses/COPYING
 
-FROM docker.io/library/alpine:3.25.0@sha256:c0842bd71f735671dfed8716632d34c9774e108e836aaae37b7109f30ad238e1
+FROM docker.io/library/alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 RUN apk add --no-cache bluez-btmgmt
 

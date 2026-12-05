@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T05:17:29+00:00",
+  "checked_at": "2026-12-05T13:25:38+00:00",
   "errors": [],
   "images": [
     {
@@ -8,7 +8,7 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "upstream_digest": "sha256:c0842bd71f735671dfed8716632d34c9774e108e836aaae37b7109f30ad238e1",
+      "upstream_digest": "sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc",
       "version": "3.25.0"
     },
     {
@@ -17,7 +17,7 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "upstream_digest": "sha256:c0842bd71f735671dfed8716632d34c9774e108e836aaae37b7109f30ad238e1",
+      "upstream_digest": "sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc",
       "version": "3.25.0"
     }
   ],
